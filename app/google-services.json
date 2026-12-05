@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "914946396622",
+    "project_id": "parkcontrol-aec97",
+    "storage_bucket": "parkcontrol-aec97.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914946396622:android:7bb93e793430b7f6c49b9f",
+        "android_client_info": {
+          "package_name": "com.example.parkcontrol"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEoSDrfjLKZke1k9jgbLWjIlGL04U84oM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
